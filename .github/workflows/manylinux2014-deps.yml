@@ -32,7 +32,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  IMAGE: ghcr.io/iterorganization/imas-core-deps-manylinux2014
+  IMAGE: ghcr.io/louwrensth/imas-core-deps-manylinux2014
   # Single source of truth for the base image version. Pinned to a dated tag,
   # not "latest": bump it here and the next run builds a new image. The
   # Dockerfile has no default and is always given this value by the workflow.
